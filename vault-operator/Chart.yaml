@@ -6,7 +6,7 @@ name: vault-secrets-operator
 version: 0.8.1
 appVersion: "0.8.1"
 kubeVersion: ">=1.21.0-0"
-description: Official Vault Secrets Operator Chart
+description: Official Vault Secrets Operator Charts
 type: application
 sources:
   - https://github.com/hashicorp/vault-secrets-operator
